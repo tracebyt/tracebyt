@@ -1,16 +1,30 @@
 ## Hi there 👋
 
-<!--
-**tracebyt/tracebyt** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Cybersecurity | VAPT | Web Application Security
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Cybersecurity professional with 3 years of IT industry experience at Tata Consultancy Services (TCS).
+
+Skilled in identifying, analyzing, and validating security vulnerabilities, assessing their impact, and recommending effective remediation strategies.
+
+## Technical Skills
+
+- Web Application Penetration Testing
+- Vulnerability Assessment
+- Network Security
+- OWASP Top 10
+- Authentication and Authorization Testing
+- Reconnaissance and Enumeration
+- Vulnerability Analysis and Reporting
+
+## Tools & Technologies
+
+- **Security Tools:** Burp Suite, Nmap, SQLmap, Metasploit, Gobuster, ffuf
+- **Programming & Scripting:** Python, Bash
+- **Operating Systems:** Kali Linux, Windows
+- **Other Technologies:** Git, GitHub, SQL, Flask
+
+## Certification
+
+- Certified Associate Penetration Tester (CAPT)
